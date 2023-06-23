@@ -4,7 +4,7 @@ day.js
 ```html
 <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.8/dayjs.min.js"></script>
 <script>
-dayjs().format('YYYY-MM-DD HH:mm:ss')l
+dayjs().format('YYYY-MM-DD HH:mm:ss')
 </script>
 ```
 
